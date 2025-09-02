@@ -1,0 +1,87 @@
+.padre{
+    background-color: honeydew;
+    padding: 20px; 
+    display: flex; /*El flex se aplica a la caja padre*/
+    flex-direction: row;
+    height: 300px;
+    flex-wrap: wrap-reverse;
+    justify-content: center; 
+    align-items: center; 
+}
+.padre .caja1{
+   background-color: darksalmon;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: brown;
+    color: black;
+    font-size: 25px;
+    width: 200px;
+}
+.padre .caja2{
+    background-color: darksalmon;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: brown;
+    color: black;
+    font-size: 25px;
+    width: 33%;
+}
+.padre .caja3{
+    background-color: darksalmon;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: brown;
+    color: black;
+    font-size: 25px;
+    width: 33%;
+}
+.padre .caja4{
+    background-color: rgb(104, 65, 52);
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: rgb(73, 83, 139);
+    color: rgb(58, 26, 26);
+    font-size: 25px;
+    width: 33%;
+}
+
+
+*{margin:10px;}
+.padre-grid{
+    background-color: darkcyan;
+    padding: 10px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 4fr 1fr;
+
+}
+.padre-grid .a{
+    background-color: rgb(179, 73, 138);
+    grid-column: 1/5; 
+    grid-row: 1/2; 
+}
+.padre-grid .b{
+    background-color: rgb(98, 42, 109);
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.padre-grid .c{
+    background-color: rgb(67, 167, 89);
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+.padre-grid .d{
+    background-color: rgb(197, 33, 33);
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+.padre-grid .e{
+    background-color: rgb(62, 80, 30);
+    grid-column: 1/5;
+    grid-row: 3/4;
+}
